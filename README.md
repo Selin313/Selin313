@@ -4,6 +4,8 @@
 
 I'm currently a senior at Arizona State University pursuing a bachelor's degree in Graphic Information Technology with a focus on Full Stack Development and a minor in Data Science.
 
+I enjoy the problem-solving aspect of coding and learning how different technologies work. After graduation, I plan on looking into cyber security, data analysis or game development. 
+
 Outside of school and coding, I enjoy drawing, design, animal care and gaming.
 
 ## Technical Skills
